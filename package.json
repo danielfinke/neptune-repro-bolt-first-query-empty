@@ -1,0 +1,29 @@
+{
+  "name": "neptune-repro-first-query-empty",
+  "version": "0.1.0",
+  "description": "Reproduces a Neptune Bolt driver issue where the first read after a write returns empty results.",
+  "author": "Daniel Finke <danielfinke2011@gmail.com>",
+  "license": "MPL-2.0",
+  "private": true,
+  "type": "module",
+  "files": [],
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node ."
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "neo4j-driver-lite": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.27"
+  },
+  "engines": {
+    "node": ">=20.19.6",
+    "pnpm": ">=10.0.0"
+  },
+  "packageManager": "pnpm@10.2.1+sha512.398035c7bd696d0ba0b10a688ed558285329d27ea994804a52bad9167d8e3a72bcb993f9699585d3ca25779ac64949ef422757a6c31102c12ab932e5cbe5cc92"
+}
