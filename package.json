@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "commander": "^14.0.3",
-    "neo4j-driver-lite": "^6.0.1"
+    "neo4j-driver-lite": "^5.28.3"
   },
   "devDependencies": {
     "@types/node": "^20.19.27"
